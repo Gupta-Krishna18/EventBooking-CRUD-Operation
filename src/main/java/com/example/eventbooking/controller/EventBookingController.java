@@ -46,6 +46,7 @@ public class EventBookingController {
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> delete(@PathVariable Long id) {
         service.delete(id);
+        System.out.println("check point");
         return ResponseEntity.noContent().build();
     }
 }
