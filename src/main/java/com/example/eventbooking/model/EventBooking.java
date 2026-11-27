@@ -10,6 +10,14 @@ import java.time.LocalDate;
 @AllArgsConstructor
 public class EventBooking {
 
+    public EventBooking(Long id, String name, String college, String eventName, LocalDate date) {
+        this.id = id;
+        this.name = name;
+        this.college = college;
+        this.eventName = eventName;
+        this.date = date;
+    }
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -18,5 +26,45 @@ public class EventBooking {
     private String college;
     private String eventName;
     private LocalDate date;
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getCollege() {
+        return college;
+    }
+
+    public void setCollege(String college) {
+        this.college = college;
+    }
+
+    public String getEventName() {
+        return eventName;
+    }
+
+    public void setEventName(String eventName) {
+        this.eventName = eventName;
+    }
+
+    public LocalDate getDate() {
+        return date;
+    }
+
+    public void setDate(LocalDate date) {
+        this.date = date;
+    }
 }
 // jai shree ram
